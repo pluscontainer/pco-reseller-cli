@@ -1,4 +1,4 @@
-FROM golang:1.26@sha256:68cb6d68bed024785b69195b89af7ac7a444f27791435f98647edff595aa0479 AS build
+FROM golang:1.26@sha256:52edb89cb5abbbf414688a978cbeda6092857274330dcc81ffb7fa02d2f4c555 AS build
 RUN mkdir /src
 COPY ./ /src/
 WORKDIR /src
